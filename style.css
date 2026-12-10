@@ -961,8 +961,8 @@ section h2 {
         width: 100%;
         height: 260px;
         max-height: 260px;
-        object-fit: contain;
-        background: #111;
+       object-fit: cover;
+background: transparent;
     }
 
     .hero-content {
